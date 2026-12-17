@@ -37,6 +37,13 @@ nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;f
 .btn{display:inline-block;background:var(--org);color:#fff;font-weight:800;text-decoration:none;padding:14px 26px;border-radius:999px;border:0;font-size:16px;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 30px rgba(255,90,31,.35)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(255,90,31,.5)}
 .btn.ghost{background:transparent;border:2px solid #4a4a50;box-shadow:none;color:var(--ink)}.btn.ghost:hover{border-color:var(--org)}
+.hero2{padding:56px 0 70px;background:radial-gradient(900px 500px at 85% 20%,rgba(255,90,31,.16),transparent 60%),var(--bg)}
+.h2grid{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+.h2txt h1{font-size:clamp(38px,5.6vw,72px)}
+.vidbox{border-radius:22px;overflow:hidden;border:1px solid #34343a;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 4px rgba(255,90,31,.15)}
+.vidbox video{width:100%;aspect-ratio:848/464;object-fit:cover;display:block;background:#000}
+.vidcap{margin-top:14px;display:flex;flex-direction:column;gap:3px;font-size:14px;color:var(--mute)}.vidcap b{color:var(--ink);font-size:16px}
+@media(max-width:900px){.h2grid{grid-template-columns:1fr}.h2vid{order:-1}.hero2{padding:28px 0 50px}}
 .hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,11,12,.94) 0%,rgba(11,11,12,.72) 48%,rgba(11,11,12,.35) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 28%)}
@@ -97,17 +104,17 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <ul><li><a href="#why">Why egg crate</a></li><li><a href="#how">How it works</a></li><li><a href="#compare">Results</a></li><li><a href="#faq">FAQ</a></li></ul>
 <a class="btn" href="#buy" style="padding:10px 20px;font-size:14px">Where to buy</a></div></nav>
 
-<header class="hero" id="top">
-<img class="poster" src="assets/poster.jpg" alt="" aria-hidden="true">
-<video autoplay muted loop playsinline preload="auto" poster="assets/poster.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>
-<div class="wrap" style="width:100%">
+<header class="hero2" id="top"><div class="wrap h2grid">
+<div class="h2txt">
 <div class="eyebrow">Paint booth exhaust filters</div>
 <h1>Hold more<br>paint.<br><em>Breathe easier.</em></h1>
 <p class="lede">Convoluted egg crate exhaust filters that hold 21.7% more paint than a leading competing filter in independent lab testing.</p>
 <div class="cta"><a class="btn" href="#buy">Where to buy</a><a class="btn ghost" href="#compare">See the test results</a></div>
 <div class="chips"><span class="chip">Patent pending</span><span class="chip">Independent lab tested</span><span class="chip">99.41% removal efficiency</span><span class="chip">Coming soon from TFS</span><span class="chip">Competitively priced</span></div>
 </div>
-</header>
+<div class="h2vid"><div class="vidbox"><video id="herovid" autoplay muted loop playsinline controls preload="auto" poster="assets/poster.jpg"><source src="assets/hero.mp4" type="video/mp4"></video></div>
+<div class="vidcap"><b>Egg Crate Filter™ exhaust pad</b><span>White high-loft polyester pad with a dimpled egg crate surface. 20 x 20, 24 x 24, 20 x 25 and custom blankets.</span></div></div>
+</div></header>
 
 <div class="stats"><div class="wrap"><div class="grid">
 <div class="stat rv"><b>21.7%</b><span>more paint held than a leading competing filter in independent lab testing (8.0 lb vs 6.58 lb)*</span></div>
@@ -187,7 +194,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <footer><div class="wrap">© <span id="yr"></span> Egg Crate Filters™. Paint booth exhaust filters. Patent pending. Egg Crate Filter™ is a pending trademark. Always follow your booth manufacturer's filter and fire-safety requirements.</div></footer>
 
 <script>
-var DRAFT=false;
+var DRAFT=false;var hv=document.getElementById('herovid');if(hv){hv.muted=true;var pp=hv.play();if(pp&&pp.catch)pp.catch(function(){})}
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);var c=e.target.querySelector('[data-count]');if(c)count(c)}})},{threshold:.15});
