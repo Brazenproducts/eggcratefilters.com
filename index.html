@@ -36,7 +36,7 @@ a{color:inherit}img,video{max-width:100%;display:block}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .draft{background:#b3261e;color:#fff;font:600 13px/1.3 system-ui,sans-serif;text-align:center;padding:8px 12px;letter-spacing:.02em}
 nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:140px}
 .logo{font-weight:900;letter-spacing:-.02em;font-size:20px;text-decoration:none}.logo b{color:var(--acc)}
 nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:600}nav li a{text-decoration:none;color:var(--mute)}nav li a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--org);color:#0f2a43;font-weight:800;text-decoration:none;padding:14px 26px;border-radius:999px;border:0;font-size:16px;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 30px rgba(120,200,40,.35)}
@@ -55,8 +55,8 @@ nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;f
 .pp-stamp{position:absolute;right:14px;top:14px;background:#b8ff5c;color:#0f2a43;font:900 12px/1.1 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border-radius:8px;transform:rotate(4deg);box-shadow:0 6px 20px rgba(0,0,0,.5);z-index:3}
 .vidbox{position:relative}
 .pp-band{background:#b8ff5c;color:#0f2a43;text-align:center;padding:26px 0}.pp-band h2{margin:0;font-size:clamp(26px,4vw,44px);color:#0f2a43;letter-spacing:-.02em}.pp-band p{margin:6px 0 0;font-weight:700;color:#0f2a43}
-.logoimg{position:relative;display:inline-block;line-height:0}.logoimg img{height:58px;width:auto;display:block}.logoimg sup{position:absolute;right:-13px;top:6px;font:700 12px/1 system-ui,sans-serif;color:#0f2a43;line-height:1}
-.flogo{height:54px;width:auto;margin:0 0 10px;display:block}
+.logoimg{position:relative;display:inline-block;line-height:0}.logoimg img{height:120px;width:auto;display:block}.logoimg sup{position:absolute;right:-18px;top:8px;font:700 16px/1 system-ui,sans-serif;color:#0f2a43;line-height:1}
+.flogo{height:110px;width:auto;margin:0 0 10px;display:block}
 .hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.72) 48%,rgba(255,255,255,.35) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 28%)}
@@ -109,7 +109,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 .uses3{grid-template-columns:repeat(3,1fr)}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(max-width:900px){.uses3{grid-template-columns:1fr}nav ul{display:none}.stats .grid{grid-template-columns:repeat(2,1fr)}.steps,.versus,.uses{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.hero{min-height:80vh}}
-@media(max-width:560px){.logo{font-size:15px}nav .btn{padding:9px 16px!important;font-size:13px!important;width:auto}section{padding:64px 0}.steps,.versus,.uses,.row{grid-template-columns:1fr}.stats .grid{grid-template-columns:1fr 1fr}.btn{width:100%;text-align:center}}
+@media(max-width:560px){.logoimg img{height:78px}nav .wrap{height:96px}.logoimg sup{right:-14px;top:4px;font-size:13px}.logo{font-size:15px}nav .btn{padding:9px 16px!important;font-size:13px!important;width:auto}section{padding:64px 0}.steps,.versus,.uses,.row{grid-template-columns:1fr}.stats .grid{grid-template-columns:1fr 1fr}.btn{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -126,7 +126,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <h1>Hold more<br>paint.<br><em>Breathe easier.</em></h1>
 <p class="lede">Convoluted egg crate™ exhaust filters that hold 21.7% more paint than a leading competing filter in independent lab testing.</p>
 <div class="cta"><a class="btn" href="#buy">Where to buy</a><a class="btn ghost" href="#compare">See the test results</a></div>
-<div class="chips"><span class="chip">Made by Walk Industrial</span><span class="chip">Patent pending</span><span class="chip">Independent lab tested</span><span class="chip">99.41% removal efficiency</span><span class="chip">Coming soon from TFS</span><span class="chip">Competitively priced</span></div>
+<div class="chips"><span class="chip">Made by Walk Industrial</span><span class="chip">Patent pending</span><span class="chip">Independent lab tested</span><span class="chip">99.41% removal efficiency</span><span class="chip">Coming soon from TFS</span><span class="chip">Wholesale</span></div>
 </div>
 <div class="h2vid"><div class="vidbox"><div class="pp-stamp">Patent<br>Pending</div><video id="herovid" autoplay muted loop playsinline controls preload="auto" poster="assets/poster.jpg"><source src="assets/hero.mp4" type="video/mp4"></video></div>
 <div class="vidcap"><b>Egg Crate™ Filter exhaust pad, from Walk Industrial</b><span>White high-loft polyester pad with a dimpled egg crate™ surface. 20 x 20, 24 x 24, 20 x 25 and custom blankets.</span></div></div>
@@ -213,10 +213,10 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <details><summary>How do I dispose of used filters?</summary><p>Loaded filters can be a fire hazard. Handle and dispose of them according to your local fire code and environmental rules, and check your booth manual.</p></details>
 </div></div></section>
 
-<section id="avail"><div class="wrap"><div class="card rv" style="border-color:var(--org)"><div class="eyebrow">Availability</div><h2 style="margin-top:8px">Coming soon from TFS.</h2><p class="sub">Egg Crate™ Filters will be available through Total Filtration Services (TFS) within the next two weeks, at competitive pricing. Contact TFS for availability and pricing, and ask for the Egg Crate™ Filter from Walk Industrial.</p></div></div></section>
+<section id="avail"><div class="wrap"><div class="card rv" style="border-color:var(--org)"><div class="eyebrow">Availability</div><h2 style="margin-top:8px">Coming soon from TFS.</h2><p class="sub">Egg Crate™ Filters will be available through Total Filtration Services (TFS) within the next two weeks, wholesale. Contact TFS for availability and sizes, and ask for the Egg Crate™ Filter from Walk Industrial.</p></div></div></section>
 <section class="quote" id="buy"><div class="wrap">
 <div class="eyebrow">Where to buy</div><h2>Contact TFS.</h2>
-<p class="sub">Egg Crate™ Filters are sold through Total Filtration Services (TFS). Contact TFS for pricing, sizes and availability, and ask for the Egg Crate™ Filter from Walk Industrial.</p>
+<p class="sub">Egg Crate™ Filters are sold through Total Filtration Services (TFS). Contact TFS for wholesale sizes and availability, and ask for the Egg Crate™ Filter from Walk Industrial.</p>
 <div class="card" style="margin-top:30px;max-width:560px;border-color:var(--org)"><div class="pp-badge" style="font-size:12px;padding:6px 12px;margin-bottom:12px">Patent Pending</div><h3 style="margin-top:0">Total Filtration Services</h3>
 <p style="color:var(--ink)">755 West Big Beaver Road, Suite 700<br>Troy, Michigan 48084</p>
 <p style="color:var(--ink)">Phone: <a href="tel:+18003313118" style="color:var(--org2)">(800) 331-3118</a><br>Web: <a href="https://totalfiltrationservices.com" style="color:var(--org2)" rel="noopener">totalfiltrationservices.com</a></p>
